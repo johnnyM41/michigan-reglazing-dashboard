@@ -1,0 +1,10 @@
+Region,Interest,Prediction
+Detroit MI,765,High demand
+Grand Rapids-Kalamazoo-Battle Creek MI,419,High demand
+South Bend-Elkhart IN,166,Medium demand
+Lansing MI,100,Medium demand
+Traverse City-Cadillac MI,76,Medium demand
+Toledo OH,46,Low demand
+Flint-Saginaw-Bay City MI,42,Low demand
+Alpena MI,0,Low demand
+Marquette MI,0,Low demand
